@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | 개발 & 디자인 연합 IT 동아리</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="개발자, 디자이너, 기획자가 함께 만드는 프리미엄 IT 동아리 NEXUS. 실제 유저가 사용하는 서비스를 빌딩하고 성장할 신입 부원을 모집합니다.">
+    <meta name="keywords" content="NEXUS, 넥서스, IT동아리, 대학생동아리, 개발동아리, 디자인동아리, 코딩, 기획, 해커톤, 프로젝트">
+    <meta name="author" content="NEXUS">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nexus-club.com/">
+    <meta property="og:title" content="NEXUS | 개발 & 디자인 연합 IT 동아리">
+    <meta property="og:description" content="기획부터 개발, 디자인까지! 실제 동작하는 웹/앱 서비스를 함께 만들 동아리 부원을 모집합니다.">
+    <meta property="og:image" content="images/hero-banner.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="NEXUS | 개발 & 디자인 연합 IT 동아리">
+    <meta property="twitter:description" content="기획부터 개발, 디자인까지! 실제 동작하는 웹/앱 서비스를 함께 만들 동아리 부원을 모집합니다.">
+    <meta property="twitter:image" content="images/hero-banner.png">
+
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Pretendard:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- GNB (Navigation Bar) -->
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="gradient-text">NEXUS</span>
+            </a>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link">소개</a></li>
+                    <li><a href="#activities" class="nav-link">주요 활동</a></li>
+                    <li><a href="#timeline" class="nav-link">모집 일정</a></li>
+                    <li><a href="#faq" class="nav-link">자주 묻는 질문</a></li>
+                    <li><a href="#contact" class="nav-link">문의하기</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-outline" id="btn-header-apply">지원하기</a>
+                <button class="menu-toggle" id="menu-toggle-btn" aria-label="메뉴 열기">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu Overlay -->
+    <div class="mobile-nav" id="mobile-nav-menu">
+        <button class="mobile-close" id="mobile-close-btn" aria-label="메뉴 닫기">&times;</button>
+        <ul>
+            <li><a href="#about" class="mobile-nav-link">소개</a></li>
+            <li><a href="#activities" class="mobile-nav-link">주요 활동</a></li>
+            <li><a href="#timeline" class="mobile-nav-link">모집 일정</a></li>
+            <li><a href="#faq" class="mobile-nav-link">자주 묻는 질문</a></li>
+            <li><a href="#contact" class="mobile-nav-link">문의하기</a></li>
+        </ul>
+        <a href="https://forms.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" id="btn-mobile-apply-now">지금 바로 지원하기</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <div class="badge">RECRUITING 2026</div>
+                    <h1 class="hero-title">
+                        아이디어를 현실로,<br>
+                        <span class="gradient-text">NEXUS</span>에서 시작하세요.
+                    </h1>
+                    <p class="hero-subtitle">
+                        NEXUS는 개발자, 디자이너, 기획자가 한 팀이 되어 상상을 서비스로 구현하는 융합 IT 프로젝트 동아리입니다. 성장의 열정을 나눌 6기 신입 부원을 찾습니다.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="https://forms.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btn-hero-apply">지원서 작성하기 <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#about" class="btn btn-secondary" id="btn-hero-more">동아리 더 알아보기</a>
+                    </div>
+                    
+                    <!-- Countdown Timer -->
+                    <div class="timer-wrapper glass-card">
+                        <p class="timer-title"><i class="fa-regular fa-clock"></i> 서류 모집 마감까지 남은 시간</p>
+                        <div id="countdown" class="countdown-container">
+                            <div class="time-box">
+                                <span id="days" class="time-num">00</span>
+                                <span class="time-label">일</span>
+                            </div>
+                            <div class="time-divider">:</div>
+                            <div class="time-box">
+                                <span id="hours" class="time-num">00</span>
+                                <span class="time-label">시간</span>
+                            </div>
+                            <div class="time-divider">:</div>
+                            <div class="time-box">
+                                <span id="minutes" class="time-num">00</span>
+                                <span class="time-label">분</span>
+                            </div>
+                            <div class="time-divider">:</div>
+                            <div class="time-box">
+                                <span id="seconds" class="time-num">00</span>
+                                <span class="time-label">초</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in-up delay-2">
+                    <div class="image-wrapper">
+                        <!-- image generated by AI -->
+                        <img src="images/hero-banner.png" alt="NEXUS Tech and Design Illustration" id="hero-banner-img">
+                        <div class="glow-effect"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What is <span class="gradient-text">NEXUS</span>?</h2>
+                    <p class="section-desc">우리는 단순한 스터디를 넘어 실제 가치를 창출하는 서비스를 만듭니다.</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="icon-box"><i class="fa-solid fa-code"></i></div>
+                        <h3>성장 (Growth)</h3>
+                        <p>트렌디한 기술 스택을 바탕으로 정기 세션과 코드 리뷰를 진행하며 함께 개발 역량을 한 단계 업그레이드합니다.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <div class="icon-box"><i class="fa-solid fa-palette"></i></div>
+                        <h3>협업 (Collaboration)</h3>
+                        <p>개발자, 디자이너, 기획자가 팀을 이루어 유기적으로 소통하고 진정한 애자일 프로세스를 경험합니다.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <div class="icon-box"><i class="fa-solid fa-rocket"></i></div>
+                        <h3>실현 (Execution)</h3>
+                        <p>아이디어 빌딩에서 그치지 않고 배포 및 실제 마케팅을 진행하여 유저의 피드백을 직접 받아봅니다.</p>
+                    </div>
+                </div>
+
+                <!-- Roles / Tracks -->
+                <div class="tracks-wrapper">
+                    <h3 class="tracks-title">모집 트랙</h3>
+                    <div class="tracks-grid">
+                        <div class="track-item glass-card">
+                            <div class="track-header">
+                                <h4>Planner / PM</h4>
+                                <span class="track-badge">2-3명</span>
+                            </div>
+                            <p class="track-desc">아이디어를 구체화하고 사용자 인터뷰, 데이터 분석을 거쳐 요구사항 정의서와 기획서 작성을 주도합니다.</p>
+                            <ul class="track-bullets">
+                                <li>서비스 기획 및 로드맵 설계</li>
+                                <li>프로젝트 일정 관리 및 소통 조율</li>
+                            </ul>
+                        </div>
+                        <div class="track-item glass-card">
+                            <div class="track-header">
+                                <h4>UI/UX Designer</h4>
+                                <span class="track-badge">3-4명</span>
+                            </div>
+                            <p class="track-desc">사용자 친화적인 인터페이스를 고민하여 브랜드 아이덴티티와 와이어프레임, 와우 포인트를 주는 디자인 시스템을 설계합니다.</p>
+                            <ul class="track-bullets">
+                                <li>Figma를 활용한 프로토타입 제작</li>
+                                <li>개발팀과의 디자인 자산 인계 및 검수</li>
+                            </ul>
+                        </div>
+                        <div class="track-item glass-card">
+                            <div class="track-header">
+                                <h4>Frontend Engineer</h4>
+                                <span class="track-badge">5-6명</span>
+                            </div>
+                            <p class="track-desc">디자이너의 시안을 웹/앱 화면으로 구현하고, 사용자 반응을 즉시 반영하여 최상의 사용자 경험(UX)을 이끌어 냅니다.</p>
+                            <ul class="track-bullets">
+                                <li>React / Next.js / TailwindCSS 등 활용</li>
+                                <li>인터랙티브 웹 구현 및 API 연동</li>
+                            </ul>
+                        </div>
+                        <div class="track-item glass-card">
+                            <div class="track-header">
+                                <h4>Backend Engineer</h4>
+                                <span class="track-badge">5-6명</span>
+                            </div>
+                            <p class="track-desc">서비스가 안정적으로 돌아갈 수 있도록 대용량 트래픽에 견디는 서버 아키텍처와 DB 설계, 보안 및 비즈니스 로직을 구축합니다.</p>
+                            <ul class="track-bullets">
+                                <li>Spring Boot / Node.js / FastAPI 등 활용</li>
+                                <li>AWS 인프라 설계 및 REST API 개발</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities" class="activities-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">주요 활동 내용</h2>
+                    <p class="section-desc">한 학기 동안 우리는 이런 혁신적인 활동들을 진행합니다.</p>
+                </div>
+                
+                <div class="activities-grid">
+                    <div class="activity-card glass-card">
+                        <div class="activity-img-placeholder">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="activity-body">
+                            <span class="activity-tag">WEEKLY</span>
+                            <h3>정기 기술 & 디자인 세션</h3>
+                            <p>매주 토요일, 각 분야별 트렌디한 기술과 실무 지식을 공부하는 세션을 가집니다. 서로의 경험을 나누는 라이트닝 토크도 열립니다.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-card glass-card">
+                        <div class="activity-img-placeholder">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div class="activity-body">
+                            <span class="activity-tag">EVENT</span>
+                            <h3>무박 2일 메인 해커톤</h3>
+                            <p>주말 이틀 동안 기획, 디자인, 개발을 한자리에서 완성하는 해커톤을 진행합니다. 네트워킹과 피자 파티, 네임드 연사 멘토링이 함께합니다.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-card glass-card">
+                        <div class="activity-img-placeholder">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <div class="activity-body">
+                            <span class="activity-tag">PROJECT</span>
+                            <h3>장기 융합 프로젝트 빌딩</h3>
+                            <p>3개월간 실제 시장 론칭을 목표로 MVP(Minimum Viable Product)를 제작합니다. 클라우드 비용 지원 및 론칭 축하 파티가 제공됩니다.</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-card glass-card">
+                        <div class="activity-img-placeholder">
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                        </div>
+                        <div class="activity-body">
+                            <span class="activity-tag">NETWORKING</span>
+                            <h3>네트워킹 & 데모데이</h3>
+                            <p>완성된 작품을 현업 IT 전문가와 선배 기수들 앞에서 검증받는 데모데이와 다양한 IT 파트너사들과의 밤샘 네트워킹을 진행합니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recruitment Timeline Section -->
+        <section id="timeline" class="timeline-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">모집 일정 및 절차</h2>
+                    <p class="section-desc">NEXUS 6기 합류를 위한 상세 일정표입니다. 일정을 꼭 확인해 주세요!</p>
+                </div>
+                
+                <div class="timeline-visual">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-step glass-card">
+                        <div class="step-badge">Step 01</div>
+                        <div class="step-content">
+                            <h3>서류 접수</h3>
+                            <p class="step-date">2026. 06. 20 (토) ~ 2026. 07. 05 (일) 23:59</p>
+                            <p class="step-desc">자기소개 및 포트폴리오를 기반으로 기본적인 역량과 열정을 확인합니다.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-step glass-card">
+                        <div class="step-badge">Step 02</div>
+                        <div class="step-content">
+                            <h3>서류 결과 발표</h3>
+                            <p class="step-date">2026. 07. 08 (수) 18:00</p>
+                            <p class="step-desc">개별 이메일 및 문자를 통해 서류 합격 여부와 면접 일정을 공지합니다.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-step glass-card">
+                        <div class="step-badge">Step 03</div>
+                        <div class="step-content">
+                            <h3>비대면 면접</h3>
+                            <p class="step-date">2026. 07. 11 (토) ~ 2026. 07. 12 (일)</p>
+                            <p class="step-desc">Google Meet을 통해 약 20분간 협업 태도와 트랙별 가치관 인터뷰를 진행합니다.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-step glass-card">
+                        <div class="step-badge">Step 04</div>
+                        <div class="step-content">
+                            <h3>최종 합격자 발표</h3>
+                            <p class="step-date">2026. 07. 15 (수) 15:00</p>
+                            <p class="step-desc">NEXUS 6기 정식 부원으로 선발되며 웰컴 키트 가이드가 전송됩니다.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step glass-card">
+                        <div class="step-badge">Step 05</div>
+                        <div class="step-content">
+                            <h3>웰컴 오리엔테이션</h3>
+                            <p class="step-date">2026. 07. 18 (토) 14:00</p>
+                            <p class="step-desc">신입 부원 전체가 참여하는 첫 오프라인 모임 및 네트워킹 아이스브레이킹입니다. (필수 참석)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">자주 묻는 질문</h2>
+                    <p class="section-desc">지원 과정에서 가장 많이 들어오는 질문들을 모았습니다.</p>
+                </div>
+                
+                <div class="faq-list">
+                    <div class="faq-item glass-card">
+                        <button class="faq-question" id="faq-q1">
+                            <span>Q. 코딩이나 디자인이 처음인데 지원할 수 있나요?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-a1">
+                            <p>네, 가능합니다! 열정과 성장에 대한 의지가 무엇보다 중요합니다. 주도적인 학습 태도와 다른 트랙 부원들과 협업하고 소통할 준비가 되어 있는 분이라면 기초 수준이더라도 충분히 합류하실 수 있습니다. 각 트랙별 멘토링도 마련되어 있습니다.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <button class="faq-question" id="faq-q2">
+                            <span>Q. 학기 중에 학업이나 아르바이트와 병행할 수 있나요?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-a2">
+                            <p>주요 정기 행사는 매주 토요일 오후 2시~6시에 진행됩니다. 토요일 세션은 필수 참석을 원칙으로 하므로 토요일 오후 일정을 비우실 수 있다면 학업과의 병행은 충분히 가능합니다. 단, 주중 팀별 회의 및 개발/디자인 작업 시간(주 평균 5-8시간)이 추가로 소요될 수 있습니다.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <button class="faq-question" id="faq-q3">
+                            <span>Q. 면접은 어떤 형식으로 진행되나요?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-a3">
+                            <p>면접은 지원자 1명과 NEXUS 운영진 3명으로 이루어진 다대일 면접으로 진행되며, 시간은 약 20분 내외입니다. 압박 면접이 아닌, 지원서 내용을 바탕으로 한 협업 경험 및 커뮤니케이션 성향 파악이 주를 이룹니다.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <button class="faq-question" id="faq-q4">
+                            <span>Q. 다른 대외활동이나 연합 동아리와 중복 활동이 가능한가요?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-a4">
+                            <p>공식적인 제한은 없습니다. 하지만 NEXUS의 프로젝트 활동은 몰입도가 매우 높은 편이므로, 활동에 지장을 주지 않고 약속된 협업 프로젝트 일정을 잘 소화할 수 있을지에 대해 스스로 신중히 고민해 보신 뒤 지원하시길 추천합니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Apply Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container contact-container">
+                <div class="contact-cta-card glass-card">
+                    <h2 class="cta-title">NEXUS의 새로운 여정에 함께하세요</h2>
+                    <p class="cta-desc">기회는 만드는 사람의 것입니다. 성장의 한계를 뛰어넘을 기회를 놓치지 마세요.</p>
+                    <a href="https://forms.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large btn-glow" id="btn-footer-apply-now">6기 지원하러 가기 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+                
+                <div class="contact-channels">
+                    <div class="channel-info">
+                        <h3>궁금한 점이 있으신가요?</h3>
+                        <p>모집 상세 내용, 동아리 문화 등 사소한 점이라도 언제든 편하게 물어보세요! 운영진이 신속하게 답변해 드립니다.</p>
+                    </div>
+                    
+                    <div class="channel-buttons">
+                        <a href="mailto:contact@nexus-club.com" class="channel-btn glass-card" id="btn-contact-email">
+                            <div class="channel-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <div class="channel-text">
+                                <span class="channel-label">이메일 문의</span>
+                                <span class="channel-value">contact@nexus-club.com</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </a>
+                        
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="channel-btn glass-card" id="btn-contact-insta">
+                            <div class="channel-icon"><i class="fa-brands fa-instagram"></i></div>
+                            <div class="channel-text">
+                                <span class="channel-label">공식 인스타그램 DM</span>
+                                <span class="channel-value">@nexus_it_club</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-left">
+                <span class="footer-logo">NEXUS</span>
+                <p>IT & Creative Union Project Club</p>
+            </div>
+            <div class="footer-right">
+                <p>&copy; 2026 NEXUS. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="NEXUS Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="NEXUS Github"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:contact@nexus-club.com" aria-label="NEXUS Email"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>
